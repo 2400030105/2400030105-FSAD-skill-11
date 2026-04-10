@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Mehta",
+    "email": "aarav.mehta@example.com",
+    "phone": "+91 98765 12340",
+    "address": "12 Lake View Road, Bengaluru"
+  },
+  {
+    "id": 2,
+    "name": "Isha Reddy",
+    "email": "isha.reddy@example.com",
+    "phone": "+91 98765 12341",
+    "address": "22 Green Park, Hyderabad"
+  },
+  {
+    "id": 3,
+    "name": "Kunal Sharma",
+    "email": "kunal.sharma@example.com",
+    "phone": "+91 98765 12342",
+    "address": "18 Sector 5, Noida"
+  },
+  {
+    "id": 4,
+    "name": "Meera Nair",
+    "email": "meera.nair@example.com",
+    "phone": "+91 98765 12343",
+    "address": "44 MG Road, Kochi"
+  },
+  {
+    "id": 5,
+    "name": "Rohan Verma",
+    "email": "rohan.verma@example.com",
+    "phone": "+91 98765 12344",
+    "address": "9 Civil Lines, Jaipur"
+  },
+  {
+    "id": 6,
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@example.com",
+    "phone": "+91 98765 12345",
+    "address": "31 River Street, Pune"
+  }
+]
